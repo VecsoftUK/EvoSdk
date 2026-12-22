@@ -7,3 +7,13 @@ D:\WorkSpace\WorkingProject\SDKDevelopment\SDKLibraryProject\GlobalTurnkeySource
 D:\WorkSpace\WorkingProject\SDKDevelopment\SDKLibraryProject\GlobalTurnkeySourceCode\GlobalTurnkey\obj\Release\Turnkey.csproj.CopyComplete
 D:\WorkSpace\WorkingProject\SDKDevelopment\SDKLibraryProject\GlobalTurnkeySourceCode\GlobalTurnkey\obj\Release\Turnkey.dll
 D:\WorkSpace\WorkingProject\SDKDevelopment\SDKLibraryProject\GlobalTurnkeySourceCode\GlobalTurnkey\obj\Release\Turnkey.pdb
+E:\Projects\Vantage\Dependencies\Evo\src\TurnkeySourceCode\Turnkey\bin\Release\EnvParams.xml
+E:\Projects\Vantage\Dependencies\Evo\src\TurnkeySourceCode\Turnkey\bin\Release\Turnkey.dll
+E:\Projects\Vantage\Dependencies\Evo\src\TurnkeySourceCode\Turnkey\bin\Release\Turnkey.pdb
+E:\Projects\Vantage\Dependencies\Evo\src\TurnkeySourceCode\Turnkey\bin\Release\Newtonsoft.Json.dll
+E:\Projects\Vantage\Dependencies\Evo\src\TurnkeySourceCode\Turnkey\bin\Release\Newtonsoft.Json.xml
+E:\Projects\Vantage\Dependencies\Evo\src\TurnkeySourceCode\Turnkey\obj\Release\Turnkey.csproj.AssemblyReference.cache
+E:\Projects\Vantage\Dependencies\Evo\src\TurnkeySourceCode\Turnkey\obj\Release\Turnkey.csproj.CoreCompileInputs.cache
+E:\Projects\Vantage\Dependencies\Evo\src\TurnkeySourceCode\Turnkey\obj\Release\Turnkey.csproj.CopyComplete
+E:\Projects\Vantage\Dependencies\Evo\src\TurnkeySourceCode\Turnkey\obj\Release\Turnkey.dll
+E:\Projects\Vantage\Dependencies\Evo\src\TurnkeySourceCode\Turnkey\obj\Release\Turnkey.pdb
