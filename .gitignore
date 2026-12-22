@@ -1,0 +1,12 @@
+# IDE state
+.vs/
+.idea/
+*.user
+*.suo
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+packages/
